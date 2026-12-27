@@ -1,0 +1,13 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0 -- /Users/vii/.cache/uv/builds-v0/.tmpcpWBUY/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/vii/Documents/papers/project 1
+collecting ... collected 5 items
+
+universal-extinction-impossibility/tests/test_mathematical_theorems.py::test_theorem1_exact_tv_identity PASSED [ 20%]
+universal-extinction-impossibility/tests/test_mathematical_theorems.py::test_theorem2_delayed_branching_and_3state PASSED [ 40%]
+universal-extinction-impossibility/tests/test_mathematical_theorems.py::test_theorem4_collapse_and_stability_bounds PASSED [ 60%]
+universal-extinction-impossibility/tests/test_mathematical_theorems.py::test_theorem5_positive_separation_sample_size PASSED [ 80%]
+universal-extinction-impossibility/tests/test_mathematical_theorems.py::test_theorem6_random_walk_injection_and_survival PASSED [100%]
+
+============================== 5 passed in 0.58s ===============================

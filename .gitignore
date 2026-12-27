@@ -1,0 +1,9 @@
+tmp_search/
+__pycache__/
+.pytest_cache/
+.DS_Store
+*.aux
+*.bbl
+*.blg
+*.log
+*.out

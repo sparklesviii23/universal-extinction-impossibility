@@ -1,0 +1,14 @@
+'UniversalExtinctionImpossibility.theorem3_closure_impossibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UniversalExtinctionImpossibility.theorem2A_exact_prefix_match' depends on axioms: [propext, Quot.sound]
+'UniversalExtinctionImpossibility.theorem2A_chainExt_extinct' depends on axioms: [propext, Quot.sound]
+'UniversalExtinctionImpossibility.theorem2A_chainEsc_never_extinct' depends on axioms: [propext, Quot.sound]
+'UniversalExtinctionImpossibility.theorem4_collapse_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniversalExtinctionImpossibility.theorem5_positive_separation_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UniversalExtinctionImpossibility.theorem6_walkEncode_escapes' depends on axioms: [propext, Quot.sound]
+'UniversalExtinctionImpossibility.theorem6_walkEncode_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
